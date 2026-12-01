@@ -1,19 +1,47 @@
 # Haseem Ajaz
+
 SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerce plugins and WordPress automation at Tetra Technologies.
+
+[![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/haseemajaz/Google-Indexing-API-Publisher)
+*My SEO tools as 1-click Pinokio apps — first one live soon: Google Indexing API Publisher.*
+
 ## What I do
+
 - Technical and on-page SEO, Rank Math, Google Search Console, SEMrush
 - WordPress and WooCommerce development, plugins and store fixes
 - Python automation for SEO, indexing, scraping and content workflows
 - SEO for multiple client websites, including e-commerce and business sites
+
 ## Featured projects
+
 - Google Indexing API Publisher - https://github.com/haseemajaz/Google-Indexing-API-Publisher - Python script to submit URLs to Google's Indexing API for faster indexing. 12 stars.
-- AI Powered WordPress Blog Generator - https://github.com/haseemajaz/AI-Powered-WordPress-Blog-Generator - Python app with a GUI to generate and publish WordPress blog posts with the OpenAI API.
+- AI Powered WordPress Blog Generator - https://github.com/haseemajaz/AI-Powered-WordPress-Blog-Generator - Python app with a GUI to generate and publish WordPress blog posts with the OpenAI API. (Note: the code file was never pushed to this repo — restore wp_poster.py before promoting it.)
 - WooCommerce Buy Now Button - https://github.com/haseemajaz/WooCommerce-Buy-Now-Button - Add a Buy Now button to WooCommerce product pages.
 - Google Allintitle Search Scraper - https://github.com/haseemajaz/Google-Allintitle-Search-Scraper - Scrape Google search results using the allintitle operator.
 - Hide WordPress Admin Help and Screen Options - https://github.com/haseemajaz/Hide-WordPress-Admin-Help-and-Screen-Options - Clean up the WordPress admin interface.
-## Links
-- Website: https://haseemajaz.com
-- LinkedIn: https://www.linkedin.com/in/haseemajaz/
-- Company: Tetra Technologies
+
 ## Open source
+
 I contribute to beginner friendly open source issues in Python, WordPress, WooCommerce and SEO tooling.
+
+- 61 pull requests submitted, 37 merged, 21 open (as of 1 Dec 2026) — including a merged PR to npm-install-audit.
+
+## Tech stack
+
+Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console · SEMrush · Git
+
+## Current focus
+
+- Turning my Python SEO tools into 1-click Pinokio apps
+- Growing haseemajaz.com and my Substack "SEO That Actually Works"
+- Open-source contributions in Python, WordPress and SEO tooling
+
+## Links
+
+- Website: https://haseemajaz.com
+- Pinokio: https://pinokio.co/u/haseemajaz
+- Substack: https://haseemajaz.substack.com
+- Kaggle: https://www.kaggle.com/haseemajaz
+- LinkedIn: https://www.linkedin.com/in/haseemajaz/
+- Fiverr: https://www.fiverr.com/iamhaseemajaz
+- Company: Tetra Technologies
