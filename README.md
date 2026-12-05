@@ -5,6 +5,11 @@ SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerc
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/haseemajaz/Google-Indexing-API-Publisher)
 *My SEO tools as 1-click Pinokio apps. First one live: [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher).*
 
+## Pinokio apps (1-click install)
+- [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher) — submit URLs to Google's Indexing API in bulk from a spreadsheet
+- [Broken Link Checker](https://pinokio.co/apps/github-com-haseemajaz-broken-link-checker) — crawl any site and get every broken link with its source page, CSV report
+- [Google Allintitle Search Scraper](https://pinokio.co/apps/github-com-haseemajaz-google-allintitle-search-scraper) — bulk allintitle: keyword competition counts to Excel
+
 ## What I do
 
 - Technical and on-page SEO, Rank Math, Google Search Console, SEMrush
