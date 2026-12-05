@@ -3,7 +3,7 @@
 SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerce plugins and WordPress automation at Tetra Technologies.
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/haseemajaz/Google-Indexing-API-Publisher)
-*My SEO tools as 1-click Pinokio apps — first one live soon: Google Indexing API Publisher.*
+*My SEO tools as 1-click Pinokio apps. First one live: [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher).*
 
 ## What I do
 
@@ -24,7 +24,7 @@ SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerc
 
 I contribute to beginner friendly open source issues in Python, WordPress, WooCommerce and SEO tooling.
 
-- 61 pull requests submitted, 37 merged, 21 open (as of 1 Dec 2026) — including a merged PR to npm-install-audit.
+- 63 pull requests submitted, 39 merged, 21 open, 3 closed unmerged (as of 4 Dec 2026), including a merged PR to npm-install-audit.
 
 ## Tech stack
 
