@@ -49,4 +49,6 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Kaggle: https://www.kaggle.com/haseemajaz
 - LinkedIn: https://www.linkedin.com/in/haseemajaz/
 - Fiverr: https://www.fiverr.com/iamhaseemajaz
+- Upwork: https://www.upwork.com/freelancers/~01a69d950193846cbe
+- Freelancer: https://www.freelancer.com/u/haseemajaz
 - Company: Tetra Technologies
