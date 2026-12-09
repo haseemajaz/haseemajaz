@@ -6,9 +6,9 @@ SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerc
 *My SEO tools as 1-click Pinokio apps. First one live: [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher).*
 
 ## Pinokio apps (1-click install)
-- [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher) — submit URLs to Google's Indexing API in bulk from a spreadsheet
-- [Broken Link Checker](https://pinokio.co/apps/github-com-haseemajaz-broken-link-checker) — crawl any site and get every broken link with its source page, CSV report
-- [Google Allintitle Search Scraper](https://pinokio.co/apps/github-com-haseemajaz-google-allintitle-search-scraper) — bulk allintitle: keyword competition counts to Excel
+- [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher) - submit URLs to Google's Indexing API in bulk from a spreadsheet
+- [Broken Link Checker](https://pinokio.co/apps/github-com-haseemajaz-broken-link-checker) - crawl any site and get every broken link with its source page, CSV report
+- [Google Allintitle Search Scraper](https://pinokio.co/apps/github-com-haseemajaz-google-allintitle-search-scraper) - bulk allintitle: keyword competition counts to Excel
 
 ## What I do
 
@@ -17,10 +17,20 @@ SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerc
 - Python automation for SEO, indexing, scraping and content workflows
 - SEO for multiple client websites, including e-commerce and business sites
 
+## Hire me
+
+I am available for remote work from Pakistan in Technical SEO, WordPress, WooCommerce and Shopify, and Python SEO tools. I am CTO at Tetra Technology.
+
+[Hire me on Upwork](https://www.upwork.com/freelancers/~01a69d950193846cbe) | [Visit my website](https://haseemajaz.com) | [Connect on LinkedIn](https://www.linkedin.com/in/haseemajaz/)
+
+## Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Technical SEO](https://img.shields.io/badge/Technical_SEO-4285F4?style=flat-square&logo=google&logoColor=white) ![Rank Math](https://img.shields.io/badge/Rank_Math-7248B9?style=flat-square) ![Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white) ![SEMrush](https://img.shields.io/badge/SEMrush-FF642D?style=flat-square&logo=semrush&logoColor=white)
+
 ## Featured projects
 
 - Google Indexing API Publisher - https://github.com/haseemajaz/Google-Indexing-API-Publisher - Python script to submit URLs to Google's Indexing API for faster indexing. 12 stars.
-- AI Powered WordPress Blog Generator - https://github.com/haseemajaz/AI-Powered-WordPress-Blog-Generator - Python app with a GUI to generate and publish WordPress blog posts with the OpenAI API. (Note: the code file was never pushed to this repo — restore wp_poster.py before promoting it.)
+- AI Powered WordPress Blog Generator - https://github.com/haseemajaz/AI-Powered-WordPress-Blog-Generator - Python app with a GUI to generate and publish WordPress blog posts with the OpenAI API. (Note: the code file was never pushed to this repo - restore wp_poster.py before promoting it.)
 - WooCommerce Buy Now Button - https://github.com/haseemajaz/WooCommerce-Buy-Now-Button - Add a Buy Now button to WooCommerce product pages.
 - Google Allintitle Search Scraper - https://github.com/haseemajaz/Google-Allintitle-Search-Scraper - Scrape Google search results using the allintitle operator.
 - Hide WordPress Admin Help and Screen Options - https://github.com/haseemajaz/Hide-WordPress-Admin-Help-and-Screen-Options - Clean up the WordPress admin interface.
@@ -30,6 +40,10 @@ SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerc
 I contribute to beginner friendly open source issues in Python, WordPress, WooCommerce and SEO tooling.
 
 - 63 pull requests submitted, 39 merged, 21 open, 3 closed unmerged (as of 4 Dec 2026), including a merged PR to npm-install-audit.
+
+## Achievements
+
+GitHub achievements: YOLO, Pull Shark x2 and Quickdraw. [View my achievements](https://github.com/haseemajaz?tab=achievements)
 
 ## Tech stack
 
@@ -51,4 +65,8 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Fiverr: https://www.fiverr.com/iamhaseemajaz
 - Upwork: https://www.upwork.com/freelancers/~01a69d950193846cbe
 - Freelancer: https://www.freelancer.com/u/haseemajaz
+- Superprof: https://www.superprof.pk/technical-seo-expert-pakistan-learn-seo-wordpress-and-shopify-with-real-client-work.html
+- YouTube: https://www.youtube.com/@haseemajaztechworld
+- Tetra Technology: https://thetetratechnology.com
+- ORCID: https://orcid.org/0000-0002-7625-3536
 - Company: Tetra Technologies
