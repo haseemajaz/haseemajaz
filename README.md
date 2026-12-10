@@ -43,7 +43,7 @@ I contribute to beginner friendly open source issues in Python, WordPress, WooCo
 
 ## Achievements
 
-GitHub achievements: YOLO, Pull Shark x2 and Quickdraw. [View my achievements](https://github.com/haseemajaz?tab=achievements)
+GitHub achievements: YOLO, Pull Shark x2, Quickdraw and Starstruck (16 stars on Google-Indexing-API-Publisher). [View my achievements](https://github.com/haseemajaz?tab=achievements)
 
 ## Tech stack
 
