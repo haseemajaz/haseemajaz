@@ -69,4 +69,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - YouTube: https://www.youtube.com/@haseemajaztechworld
 - Tetra Technology: https://thetetratechnology.com
 - ORCID: https://orcid.org/0000-0002-7625-3536
+- Credly: https://www.credly.com/users/haseem-ajaz
 - Company: Tetra Technologies
