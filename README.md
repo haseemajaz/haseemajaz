@@ -71,3 +71,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - ORCID: https://orcid.org/0000-0002-7625-3536
 - Credly: https://www.credly.com/users/haseem-ajaz
 - Company: Tetra Technologies
+
+- AI Governance Conference Certificate of Attendance, AI Security University, Dec 2026: https://aisec.university/verify/f70582c0-6039-4dd3-b98f-3ec2feee0e83
