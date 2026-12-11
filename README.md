@@ -76,3 +76,8 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - WordPress.org: https://profiles.wordpress.org/haseemajaz/
 - Quora: https://www.quora.com/profile/Haseem-Ajaz-1
+- Google Scholar: https://scholar.google.com/citations?user=gzibArIAAAAJ
+- ResearchGate: https://www.researchgate.net/profile/Haseem-Ajaz
+- Instagram: https://www.instagram.com/haseemajaz1
+- X: https://x.com/haseemajaz733
+- Facebook: https://www.facebook.com/haseemajaz73
