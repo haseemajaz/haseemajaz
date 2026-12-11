@@ -106,3 +106,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - Your opening hours are a promise: https://haseemajaz.substack.com/p/your-opening-hours-are-a-promise
 
+
+- A backup you have never restored is a hope: https://haseemajaz.substack.com/p/a-backup-you-have-never-restored
