@@ -91,6 +91,7 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Indie Hackers: https://www.indiehackers.com/haseemajaz
 - Medium: https://medium.com/@haseemajaz
 - HackerNoon: https://hackernoon.com/u/haseemajaz
+- Gravatar: https://gravatar.com/haseemajaz73
 
 ## Writing
 
