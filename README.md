@@ -92,3 +92,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - Two languages, one site, no guessing: https://haseemajaz.substack.com/p/two-languages-one-site-no-guessing
 
+- Inbox for price is still an answer: https://haseemajaz.substack.com/p/inbox-for-price-is-still-an-answer
+
