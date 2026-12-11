@@ -113,3 +113,6 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - A page nobody links to is a page nobody finds: https://haseemajaz.substack.com/p/a-page-nobody-links-to-is-a-page
 
+
+- Your title tag is a promise the page has to keep: https://haseemajaz.substack.com/p/your-title-tag-is-a-promise-the-page
+
