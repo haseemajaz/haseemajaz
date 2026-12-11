@@ -108,3 +108,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 
 - A backup you have never restored is a hope: https://haseemajaz.substack.com/p/a-backup-you-have-never-restored
+
+- The delivery charge should not be a surprise at checkout: https://haseemajaz.substack.com/p/the-delivery-charge-should-not-be
