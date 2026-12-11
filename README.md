@@ -104,3 +104,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - Inbox for price is still an answer: https://haseemajaz.substack.com/p/inbox-for-price-is-still-an-answer
 
+- Your opening hours are a promise: https://haseemajaz.substack.com/p/your-opening-hours-are-a-promise
+
