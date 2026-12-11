@@ -73,3 +73,6 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Company: Tetra Technologies
 
 - AI Governance Conference Certificate of Attendance, AI Security University, Dec 2026: https://aisec.university/verify/f70582c0-6039-4dd3-b98f-3ec2feee0e83
+
+- WordPress.org: https://profiles.wordpress.org/haseemajaz/
+- Quora: https://www.quora.com/profile/Haseem-Ajaz-1
