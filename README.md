@@ -3,7 +3,7 @@
 SEO and WordPress developer from Pakistan, building Python SEO tools, WooCommerce plugins and WordPress automation at Tetra Technologies.
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/haseemajaz/Google-Indexing-API-Publisher)
-*My SEO tools as 1-click Pinokio apps. First one live: [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher).*
+*My SEO tools as 1-click Pinokio apps. [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher).*
 
 ## Pinokio apps (1-click install)
 - [Google Indexing API Publisher](https://pinokio.co/apps/github-com-haseemajaz-google-indexing-api-publisher) - submit URLs to Google's Indexing API in bulk from a spreadsheet
@@ -29,7 +29,7 @@ I am available for remote work from Pakistan in Technical SEO, WordPress, WooCom
 
 ## Featured projects
 
-- Google Indexing API Publisher - https://github.com/haseemajaz/Google-Indexing-API-Publisher - Python script to submit URLs to Google's Indexing API for faster indexing. 12 stars.
+- Google Indexing API Publisher - https://github.com/haseemajaz/Google-Indexing-API-Publisher - Python script to submit URLs to Google's Indexing API for faster indexing. .
 - AI Powered WordPress Blog Generator - https://github.com/haseemajaz/AI-Powered-WordPress-Blog-Generator - Python app with a GUI to generate and publish WordPress blog posts with the OpenAI API. (Note: the code file was never pushed to this repo - restore wp_poster.py before promoting it.)
 - WooCommerce Buy Now Button - https://github.com/haseemajaz/WooCommerce-Buy-Now-Button - Add a Buy Now button to WooCommerce product pages.
 - Google Allintitle Search Scraper - https://github.com/haseemajaz/Google-Allintitle-Search-Scraper - Scrape Google search results using the allintitle operator.
@@ -39,11 +39,11 @@ I am available for remote work from Pakistan in Technical SEO, WordPress, WooCom
 
 I contribute to beginner friendly open source issues in Python, WordPress, WooCommerce and SEO tooling.
 
-- 63 pull requests submitted, 39 merged, 21 open, 3 closed unmerged (as of 4 Dec 2026), including a merged PR to npm-install-audit.
+- Pull requests submitted to open source projects, including a merged PR to npm-install-audit.
 
 ## Achievements
 
-GitHub achievements: YOLO, Pull Shark x2, Quickdraw and Starstruck (16 stars on Google-Indexing-API-Publisher). [View my achievements](https://github.com/haseemajaz?tab=achievements)
+GitHub achievements: YOLO, Pull Shark x2, Quickdraw and Starstruck. [View my achievements](https://github.com/haseemajaz?tab=achievements)
 
 ## Tech stack
 
@@ -81,3 +81,11 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Instagram: https://www.instagram.com/haseemajaz1
 - X: https://x.com/haseemajaz733
 - Facebook: https://www.facebook.com/haseemajaz73
+
+## Writing
+
+- Start Here: https://haseemajaz.substack.com/p/new-here-start-with-the-problem-you
+- Two languages, one site, no guessing: https://haseemajaz.substack.com/p/two-languages-one-site-no-guessing
+- Two pages chasing one search split the vote: https://haseemajaz.substack.com/p/two-pages-chasing-one-search-split
+- A redesign is a migration, even if the domain stays: https://haseemajaz.substack.com/p/a-redesign-is-a-migration-even-if
+- Your staging site should not be in Google: https://haseemajaz.substack.com/p/your-staging-site-should-not-be-in
