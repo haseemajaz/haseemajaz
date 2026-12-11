@@ -85,7 +85,10 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 ## Writing
 
 - Start Here: https://haseemajaz.substack.com/p/new-here-start-with-the-problem-you
-- Two languages, one site, no guessing: https://haseemajaz.substack.com/p/two-languages-one-site-no-guessing
+- Your menu is not your site structure: https://haseemajaz.substack.com/p/your-menu-is-not-your-site-structure Two languages, one site, no guessing: https://haseemajaz.substack.com/p/two-languages-one-site-no-guessing
 - Two pages chasing one search split the vote: https://haseemajaz.substack.com/p/two-pages-chasing-one-search-split
 - A redesign is a migration, even if the domain stays: https://haseemajaz.substack.com/p/a-redesign-is-a-migration-even-if
 - Your staging site should not be in Google: https://haseemajaz.substack.com/p/your-staging-site-should-not-be-in
+
+- Two languages, one site, no guessing: https://haseemajaz.substack.com/p/two-languages-one-site-no-guessing
+
