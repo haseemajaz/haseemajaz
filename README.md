@@ -81,6 +81,16 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Instagram: https://www.instagram.com/haseemajaz1
 - X: https://x.com/haseemajaz733
 - Facebook: https://www.facebook.com/haseemajaz73
+- DEV: https://dev.to/haseemajaz
+- Hashnode: https://hashnode.com/@haseemajaz
+- Linktree: https://linktr.ee/haseemajaz
+- PeoplePerHour: https://www.peopleperhour.com/freelancer/writing-translation/haseem-ajaz-content-writing-wordpress-seo-xmaaywy
+- Mentoga: https://mentoga.com/haseemajaz
+- Stack Overflow: https://stackoverflow.com/users/8334139/haseem-ajaz
+- Product Hunt: https://www.producthunt.com/@haseem_ajaz
+- Indie Hackers: https://www.indiehackers.com/haseemajaz
+- Medium: https://medium.com/@haseemajaz
+- HackerNoon: https://hackernoon.com/u/haseemajaz
 
 ## Writing
 
