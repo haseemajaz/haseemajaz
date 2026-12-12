@@ -133,3 +133,12 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - [Search your own store the way a customer spells it](https://haseemajaz.substack.com/p/search-your-own-store-the-way-a-customer)
 - [Your breadcrumbs are a map you give away free](https://haseemajaz.substack.com/p/your-breadcrumbs-are-a-map-you-give)
+
+## Hugging Face
+
+- Hugging Face: https://huggingface.co/haseemajaz
+- Tetra Technology on Hugging Face: https://huggingface.co/tetratechnology
+
+## Tools
+
+- [SEO and AI Search Visibility Checker](https://huggingface.co/spaces/tetratechnology/seo-ai-search-visibility-checker) - a free SEO and AI search visibility checker that scores title, meta, headings, canonical, schema, alt text and AEO readiness from pasted HTML, entirely in your browser.
