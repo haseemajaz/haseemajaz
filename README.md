@@ -92,6 +92,13 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Medium: https://medium.com/@haseemajaz
 - HackerNoon: https://hackernoon.com/u/haseemajaz
 - Gravatar: https://gravatar.com/haseemajaz73
+- LeetCode: https://leetcode.com/u/haseemajaz/
+- Contra: https://contra.com/haseemajaz
+- Wellfound: https://wellfound.com/u/haseem-ajaz
+- Hack The Box: https://profile.hackthebox.com/profile/01a21ed3-27b5-7044-b5f7-7f96ef33169e
+- HackerRank: https://www.hackerrank.com/profile/haseemajaz73
+- Codewars: https://www.codewars.com/users/haseemajaz
+- TryHackMe: https://tryhackme.com/p/haseem
 
 ## Writing
 
