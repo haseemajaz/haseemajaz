@@ -124,3 +124,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 - Your title tag is a promise the page has to keep: https://haseemajaz.substack.com/p/your-title-tag-is-a-promise-the-page
 
+
+- Your sitemap is a list, not a strategy: https://haseemajaz.substack.com/p/your-sitemap-is-a-list-not-a-strategy
