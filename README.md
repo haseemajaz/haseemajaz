@@ -132,3 +132,4 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - [An out of stock page is not a dead page](https://haseemajaz.substack.com/p/an-out-of-stock-page-is-not-a-dead)
 
 - [Search your own store the way a customer spells it](https://haseemajaz.substack.com/p/search-your-own-store-the-way-a-customer)
+- [Your breadcrumbs are a map you give away free](https://haseemajaz.substack.com/p/your-breadcrumbs-are-a-map-you-give)
