@@ -99,6 +99,11 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - HackerRank: https://www.hackerrank.com/profile/haseemajaz73
 - Codewars: https://www.codewars.com/users/haseemajaz
 - TryHackMe: https://tryhackme.com/p/haseem
+- Shopify Community: https://community.shopify.com/u/haseemajaz/
+- daily.dev: https://daily.dev/haseemajaz
+- Meetup: https://www.meetup.com/members/485856053/
+- AWS Skills: https://skillsprofile.skillbuilder.aws/user/b7zl4rppebvm
+- Trailhead: https://www.salesforce.com/trailblazer/haseemajaz
 
 ## Writing
 
