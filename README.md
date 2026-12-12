@@ -126,3 +126,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 
 
 - Your sitemap is a list, not a strategy: https://haseemajaz.substack.com/p/your-sitemap-is-a-list-not-a-strategy
+
+- Alt text is for the person who cannot see the image: https://haseemajaz.substack.com/p/alt-text-is-for-the-person-who-cannot
