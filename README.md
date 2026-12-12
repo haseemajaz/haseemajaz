@@ -130,3 +130,5 @@ Python · PHP · WordPress / WooCommerce · Rank Math · Google Search Console �
 - Alt text is for the person who cannot see the image: https://haseemajaz.substack.com/p/alt-text-is-for-the-person-who-cannot
 
 - [An out of stock page is not a dead page](https://haseemajaz.substack.com/p/an-out-of-stock-page-is-not-a-dead)
+
+- [Search your own store the way a customer spells it](https://haseemajaz.substack.com/p/search-your-own-store-the-way-a-customer)
